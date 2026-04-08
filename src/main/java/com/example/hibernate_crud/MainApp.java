@@ -1,4 +1,3 @@
-package com.example.hibernatecrud;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
@@ -21,9 +20,8 @@ public class MainApp {
             session.beginTransaction();
 
             Product p = new Product("Laptop", 50000);
-            session.save(p);
-
-            session.getTransaction().commit();
+ 
+           session.getTransaction().commit();
 
             System.out.println("Product saved!");
 
